@@ -27,7 +27,7 @@ Overlap đủ để đo đồng thuận. Cho gói nộp rút gọn, đề xuất
 
 ## Kết nối và kiểm tra đầu vào
 
-- Clip chuẩn bị cho phương án hai người lấy từ dashcam ban ngày CC0. Dùng `overlap.mp4` cho cả hai task CVAT và giữ `clip-a.mp4` / `clip-b.mp4` cho phần riêng nếu coach đồng ý. [Mốc cắt và nguồn clip](slides/CREDITS.md).
+- Clip chuẩn bị cho phương án hai người lấy từ dashcam ban ngày CC0. Tải `overlap.mp4` cho cả hai task CVAT và `clip-b.mp4` cho phần riêng của B tại [GitHub Releases](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/tag/day20-clips). `clip-a.mp4` nằm trong bộ clip local của Đức. [Mốc cắt và nguồn clip](slides/CREDITS.md).
 - Điền mã nhóm, URL CVAT lớp, Sheet/Form lớp và vị trí clip coach phát tại đây khi được cấp.
 - Trên CVAT lớp, kiểm tra video mở ở frame step 1, 50 frame/clip với pack 10 giây × 5 fps, hoặc theo cấu hình coach xác nhận. Xác nhận chế độ Track và một lượt nhập/xuất **CVAT for video 1.1**. Dùng hai bản overlap riêng cho A/B và một bản để phân xử.
 - Chọn pre-label theo lớp thực sự xuất hiện và ghi rõ giới hạn. Ghi cả trường hợp model không phủ một lớp của guideline. Chuẩn bị phương án dùng pre-label dự phòng của coach.
