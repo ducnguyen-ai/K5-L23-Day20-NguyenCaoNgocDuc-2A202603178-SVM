@@ -1,0 +1,128 @@
+[
+  {
+    "name": "lane",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "position",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "other",
+        "values": [
+          "other",
+          "L1",
+          "R1",
+          "L2",
+          "R2"
+        ]
+      },
+      {
+        "name": "style",
+        "input_type": "select",
+        "mutable": true,
+        "default_value": "solid",
+        "values": [
+          "solid",
+          "dashed"
+        ]
+      },
+      {
+        "name": "color",
+        "input_type": "select",
+        "mutable": true,
+        "default_value": "white",
+        "values": [
+          "white",
+          "yellow",
+          "other"
+        ]
+      },
+      {
+        "name": "kind",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "single",
+        "values": [
+          "single",
+          "double"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "road_curb",
+    "type": "polyline",
+    "attributes": []
+  },
+  {
+    "name": "drivable",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "area_type",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "direct",
+        "values": [
+          "direct",
+          "alternative"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "road_arrow",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "traffic_light",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "input_type": "select",
+        "mutable": true,
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "red",
+          "yellow",
+          "green",
+          "off"
+        ]
+      },
+      {
+        "name": "type",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "vehicle",
+        "values": [
+          "vehicle",
+          "pedestrian",
+          "beacon"
+        ]
+      },
+      {
+        "name": "facing",
+        "input_type": "select",
+        "mutable": false,
+        "default_value": "front",
+        "values": [
+          "front",
+          "side",
+          "back"
+        ]
+      },
+      {
+        "name": "edge_zone",
+        "input_type": "checkbox",
+        "mutable": true,
+        "default_value": "false",
+        "values": [
+          "false"
+        ]
+      }
+    ]
+  }
+]
