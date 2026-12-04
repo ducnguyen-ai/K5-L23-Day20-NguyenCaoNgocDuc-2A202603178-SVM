@@ -1,1 +1,61 @@
 sample_id,clip,frame_or_range,label_class,track_id,reviewer,qc_code,severity,result,evidence,notes
+QC-01,clip-a-02,f00,drivable,0,D,OK,none,Pass,team_clip-a-02_C.xml,Biên mặt đường bám sát vạch làn đầu clip
+QC-02,clip-a-02,f25,drivable,0,D,OK,none,Pass,team_clip-a-02_C.xml,Giữ ổn định ID và thuộc tính giữa clip
+QC-03,clip-a-02,f49,drivable,0,D,OK,none,Pass,team_clip-a-02_C.xml,Không lấn sang vỉa hè hoặc dải đỗ xe
+QC-04,clip-a-02,f00,road_curb,1,D,OK,none,Pass,team_clip-a-02_C.xml,Bám đúng mép bó vỉa trái
+QC-05,clip-a-02,f30,road_curb,1,D,OK,none,Pass,team_clip-a-02_C.xml,Đúng vị trí mép đường tiếp giáp vỉa hè
+QC-06,clip-a-02,f10,road_curb,2,D,OK,none,Pass,team_clip-a-02_C.xml,Bám đúng mép bó vỉa phải
+QC-07,clip-a-02,f45,road_curb,2,D,OK,none,Pass,team_clip-a-02_C.xml,Không lệch vào lòng đường
+QC-08,clip-a-02,f29,lane,3,D,OK,none,Pass,team_clip-a-02_C.xml,Nối đúng tâm vạch sơn khi xuất hiện
+QC-09,clip-a-02,f49,lane,3,D,OK,none,Pass,team_clip-a-02_C.xml,Đúng thuộc tính position và style
+QC-10,clip-a-03,f33,traffic_light,0,D,OK,none,Pass,team_clip-a-03_A.xml,Box ôm sát vỏ cụm đèn thứ nhất
+QC-11,clip-a-03,f37,traffic_light,0,D,MIN-ATTR,minor,Pass,team_clip-a-03_A.xml,Chói sáng cuối đoạn làm màu đèn khó đọc rõ
+QC-12,clip-a-03,f34,traffic_light,1,D,OK,none,Pass,team_clip-a-03_A.xml,Bắt đúng cụm đèn thứ hai
+QC-13,clip-a-03,f36,traffic_light,2,D,OK,none,Pass,team_clip-a-03_A.xml,Bắt đúng cụm đèn thứ ba
+QC-14,clip-a-03,f00,drivable,3,D,OK,none,Pass,team_clip-a-03_A.xml,Vùng lái chính xác đầu clip
+QC-15,clip-a-03,f25,drivable,3,D,OK,none,Pass,team_clip-a-03_A.xml,Vùng lái ổn định giữa clip
+QC-16,clip-a-03,f49,drivable,3,D,MIN-GEOM,minor,Pass,team_clip-a-03_A.xml,Biên xa hơi nhòe do lóa nắng tại giao lộ
+QC-17,clip-a-03,f10,lane,4,D,OK,none,Pass,team_clip-a-03_A.xml,Đúng tâm vạch kẻ đường
+QC-18,clip-a-03,f36,lane,4,D,OK,none,Pass,team_clip-a-03_A.xml,Kết thúc track đúng lúc khuất tầm nhìn
+QC-19,clip-a-03,f04,road_curb,5,D,OK,none,Pass,team_clip-a-03_A.xml,Bám sát mép vỉa hè
+QC-20,clip-a-03,f42,road_curb,5,D,OK,none,Pass,team_clip-a-03_A.xml,Polyline mượt không gãy khúc
+QC-21,clip-a-03,f08,drivable,6,D,OK,none,Pass,team_clip-a-03_A.xml,Làn liền kề đúng phạm vi
+QC-22,clip-a-03,f36,drivable,6,D,OK,none,Pass,team_clip-a-03_A.xml,Không chồng lấn lên vỉa hè
+QC-23,clip-a,f00,drivable,0,D,OK,none,Pass,team_clip-a_A.xml,Làn xe chạy chính xác
+QC-24,clip-a,f25,drivable,0,D,OK,none,Pass,team_clip-a_A.xml,Giữ ID xuyên suốt
+QC-25,clip-a,f49,drivable,0,D,MAJ-MISS,major,Fail,team_clip-a_A.xml,Clip thiếu nhãn lane và road_arrow đang chờ rà bổ sung
+QC-26,clip-a,f43,road_curb,1,D,OK,none,Pass,team_clip-a_A.xml,Mép bó vỉa rõ nét
+QC-27,clip-a,f49,road_curb,1,D,OK,none,Pass,team_clip-a_A.xml,Đúng vị trí lề đường
+QC-28,clip-a,f43,drivable,2,D,OK,none,Pass,team_clip-a_A.xml,Vùng làn phụ hợp lý
+QC-29,clip-a,f49,drivable,2,D,OK,none,Pass,team_clip-a_A.xml,Không lấn vùng cấm
+QC-30,clip-b-02,f00,drivable,0,D,OK,none,Pass,team_clip-b-02_C.xml,Polygon mặt đường chuẩn
+QC-31,clip-b-02,f49,drivable,0,D,OK,none,Pass,team_clip-b-02_C.xml,Ổn định toàn bộ 50 frame
+QC-32,clip-b-02,f00,traffic_light,1,D,OK,none,Pass,team_clip-b-02_C.xml,Box đèn giao thông chuẩn xác
+QC-33,clip-b-02,f00,lane,2,D,OK,none,Pass,team_clip-b-02_C.xml,Vạch làn ngắn đầu clip đúng tâm
+QC-34,clip-b-02,f00,road_curb,3,D,OK,none,Pass,team_clip-b-02_C.xml,Bám sát mép vỉa phải
+QC-35,clip-b-02,f49,road_curb,3,D,OK,none,Pass,team_clip-b-02_C.xml,Không lệch biên
+QC-36,clip-b-02,f15,lane,4,D,OK,none,Pass,team_clip-b-02_C.xml,Vạch làn chính giữa rõ ràng
+QC-37,clip-b-02,f49,lane,4,D,OK,none,Pass,team_clip-b-02_C.xml,Giữ ID ổn định
+QC-38,clip-b-02,f18,lane,5,D,OK,none,Pass,team_clip-b-02_C.xml,Vạch phân làn bên cạnh đúng vị trí
+QC-39,clip-b-02,f34,lane,5,D,OK,none,Pass,team_clip-b-02_C.xml,Đặt outside đúng frame khuất
+QC-40,clip-b-03,f00,lane,0,D,OK,none,Pass,team_clip-b-03_B.xml,Vạch làn đoạn đầu chính xác
+QC-41,clip-b-03,f11,lane,1,D,OK,none,Pass,team_clip-b-03_B.xml,Vạch phân nhánh đúng vị trí
+QC-42,clip-b-03,f00,lane,2,D,OK,none,Pass,team_clip-b-03_B.xml,Vạch biên trái chuẩn
+QC-43,clip-b-03,f49,lane,2,D,OK,none,Pass,team_clip-b-03_B.xml,Giữ ID suốt 50 frame
+QC-44,clip-b-03,f00,drivable,3,D,OK,none,Pass,team_clip-b-03_B.xml,Làn direct đúng phạm vi
+QC-45,clip-b-03,f49,drivable,3,D,OK,none,Pass,team_clip-b-03_B.xml,Bám theo hướng rẽ của xe
+QC-46,clip-b-03,f00,drivable,4,D,OK,none,Pass,team_clip-b-03_B.xml,Làn alternative đúng phạm vi
+QC-47,clip-b-03,f15,traffic_light,5,D,OK,none,Pass,team_clip-b-03_B.xml,Box cụm đèn 1 sát vỏ
+QC-48,clip-b-03,f25,traffic_light,5,D,OK,none,Pass,team_clip-b-03_B.xml,Thuộc tính màu nhất quán
+QC-49,clip-b-03,f15,traffic_light,6,D,OK,none,Pass,team_clip-b-03_B.xml,Box cụm đèn 2 sát vỏ
+QC-50,clip-b-03,f15,traffic_light,7,D,OK,none,Pass,team_clip-b-03_B.xml,Box cụm đèn 3 sát vỏ
+QC-51,clip-b,f00,lane,0,D,OK,none,Pass,team_clip-b_B.xml,Vạch L1 chuẩn tâm sơn
+QC-52,clip-b,f49,lane,0,D,OK,none,Pass,team_clip-b_B.xml,Không trôi polyline
+QC-53,clip-b,f00,lane,1,D,OK,none,Pass,team_clip-b_B.xml,Vạch R1 chuẩn tâm sơn
+QC-54,clip-b,f00,drivable,2,D,OK,none,Pass,team_clip-b_B.xml,Làn direct chính xác
+QC-55,clip-b,f49,drivable,2,D,OK,none,Pass,team_clip-b_B.xml,Không lấn sang làn ngược chiều
+QC-56,clip-b,f00,drivable,3,D,OK,none,Pass,team_clip-b_B.xml,Làn alternative chính xác
+QC-57,clip-b,f12,road_curb,4,D,OK,none,Pass,team_clip-b_B.xml,Bám đúng mép bó vỉa
+QC-58,clip-b,f12,traffic_light,5,D,OK,none,Pass,team_clip-b_B.xml,Box đèn giao thông chuẩn
+QC-59,clip-b,f01,lane,10,D,OK,none,Pass,team_clip-b_B.xml,Vạch làn xa rõ nét
+QC-60,clip-b,f24,lane,11,D,MAJ-MISS,major,Fail,team_clip-b_B.xml,Thiếu lớp road_arrow do dùng schema 4 lớp
