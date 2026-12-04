@@ -15,7 +15,7 @@ Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận 
 
 ## 1. Chuẩn bị
 
-- Dùng video trong task CVAT đã được phân công. Xem [mốc cắt và nguồn video](slides/CREDITS.md).
+- Dùng video trong task CVAT đã được phân công. Xem [mốc cắt và nguồn video](docs/video-sources.md).
 - Đọc [guideline v0](submission/guideline_v0.md). Khi tạo project hoặc task mới trên CVAT, mở **Labels → Raw**, dán [cvat-labels.json](cvat-labels.json) rồi bấm **Done**. Nếu project đã có bộ nhãn, dùng schema của project.
 - Mỗi task dùng một video, đặt **Frame step = 1** và kiểm tra đủ 50 frame. Chuẩn bị Form đề xuất, Sheet lớp và guideline Road v2.0 do coach cung cấp.
 
@@ -33,11 +33,11 @@ Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận 
 
 Mỗi annotator gán cùng clip overlap trong task riêng, dùng cùng guideline, cùng dãy frame và cùng bản pre-label gốc nếu áp dụng. Giữ các bản v0 độc lập đến lúc xuất XML. Báo cáo ghi các cặp thực tế được so sánh. Sau khi coach duyệt thay đổi, cập nhật v1, đo lại rồi mới tạo team-gold. QA lấy mẫu ít nhất 60 nhãn từ các clip riêng.
 
-[Task 3 · Bản nháp chung và cách xuất Round 1](round1/README.md).
+[Hướng dẫn Round 1](docs/round1.md) · [Phần của Tuyền (B)](docs/annotators/B/README.md) · [Phần của Tá (C)](docs/annotators/C/README.md)
 
 ## 3. Báo cáo và nộp bài
 
-Lưu tài liệu và kết quả cuối trong `submission/`. Xem [hướng dẫn nộp bài](SUBMISSION.md) và [rubric](RUBRIC.md).
+Lưu tài liệu và kết quả cuối trong [submission](submission/). Xem [hướng dẫn nộp bài](SUBMISSION.md) và [rubric](RUBRIC.md).
 
 Các bản xuất nhãn độc lập của A, B và C nằm trong [submission/cvat_export](submission/cvat_export/). Bản của A là trạng thái hiện tại trên CVAT và còn chờ rà nhãn. Video thô, ảnh pilot và các XML nháp làm việc được lưu riêng.
 

@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 CLIPS = ("overlap", "clip-b", "clip-b-03")
 GEOM = {"drivable":"polygon", "road_curb":"polyline", "lane":"polyline", "traffic_light":"box"}
-root = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parent.parent / "submission/cvat_export"
+root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[3] / "submission/cvat_export"
 errors = 0
 for clip in CLIPS:
     paths = sorted(root.glob(f"*_{clip}_B.xml"))

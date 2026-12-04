@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 CLIPS = ("overlap", "clip-a-02", "clip-b-02")
 GEOM = {"drivable":"polygon", "road_arrow":"polygon", "road_curb":"polyline", "lane":"polyline", "traffic_light":"box"}
-root = Path(sys.argv[1]) if len(sys.argv)>1 else Path("submission/cvat_export")
+root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[3] / "submission/cvat_export"
 errors = 0
 for clip in CLIPS:
     paths = sorted(root.glob(f"*_{clip}_C.xml"))
@@ -17,9 +17,10 @@ for clip in CLIPS:
     try:
         xml=ET.parse(path).getroot()
         assert xml.findtext("version")=="1.1", "version is not 1.1"
-        assert xml.findtext("meta/task/size")=="50", "task size is not 50"
+        size = xml.findtext("meta/task/size") or xml.findtext("meta/job/size")
+        assert size == "50", "CVAT export size is not 50"
         task_name = xml.findtext("meta/task/name", "")
-        if clip not in task_name:
+        if task_name and clip not in task_name:
             print(f"WARN {path.name}: confirm clip identity; task name = {task_name!r}")
         tracks=xml.findall("track")
         assert tracks, "no tracks"
