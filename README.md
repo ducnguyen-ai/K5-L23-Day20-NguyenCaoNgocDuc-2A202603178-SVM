@@ -11,7 +11,7 @@ Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận 
 | A | Nguyễn Cao Ngọc Đức (`2A202603178`, L2) | Nhóm trưởng, annotator, phụ trách guideline và gói nộp |
 | B | Đặng Anh Tuyền | Annotator, tổng hợp pre-label và số liệu đồng thuận |
 | C | Lê Trung Tá | Annotator, đối chiếu các ca khó |
-| D | Chờ bổ sung | Chờ bổ sung |
+| D | Trần Thọ Lâm | báo cáo |
 
 ## 1. Chuẩn bị
 
