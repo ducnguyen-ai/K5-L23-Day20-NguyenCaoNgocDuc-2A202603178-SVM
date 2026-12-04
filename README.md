@@ -33,6 +33,8 @@ Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận 
 
 Mỗi annotator gán cùng clip overlap trong task riêng, dùng cùng guideline, cùng dãy frame và cùng bản pre-label gốc nếu áp dụng. Giữ các bản v0 độc lập đến lúc xuất XML. Báo cáo ghi các cặp thực tế được so sánh. Sau khi coach duyệt thay đổi, cập nhật v1, đo lại rồi mới tạo team-gold. QA lấy mẫu ít nhất 60 nhãn từ các clip riêng.
 
+[Task 3 · Bản nháp chung và cách xuất Round 1](round1/README.md).
+
 ## 3. Báo cáo và nộp bài
 
 Lưu tài liệu và kết quả cuối trong `submission/`. Xem [hướng dẫn nộp bài](SUBMISSION.md) và [rubric](RUBRIC.md).
