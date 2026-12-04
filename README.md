@@ -7,7 +7,7 @@ Nhóm trưởng Nguyễn Cao Ngọc Đức (`2A202603178`, L2). Nhóm đăng ký
 | Người | Round 1 | Round 2 |
 | --- | --- | --- |
 | Đức (A) | Gán độc lập `overlap.mp4`, `clip-a.mp4` và `clip-a-03.mp4`. Giữ guideline v0 và đề xuất gửi coach. | Sửa bản A theo v1 rồi xuất XML. Khi các bản v1 đã khóa, chủ trì phân xử team-gold và tổng hợp gói nộp. |
-| `trantholam2k4` (B) | Gán độc lập `overlap.mp4`, `clip-b.mp4` và `clip-b-03.mp4`. Giữ XML pre-label gốc và phụ trách tổng hợp IAA sau khi nhận đủ ba bản overlap v0. | Sửa bản B theo v1, tính lại IAA trên cùng phạm vi và phụ trách QA chéo. |
+| `Tuyền` (B) | Gán độc lập `overlap.mp4`, `clip-b.mp4` và `clip-b-03.mp4`. Giữ XML pre-label gốc và phụ trách tổng hợp IAA sau khi nhận đủ ba bản overlap v0. | Sửa bản B theo v1, tính lại IAA trên cùng phạm vi và phụ trách QA chéo. |
 | `trungta` (C) | Gán độc lập `overlap.mp4`, nhận `clip-a-02.mp4` từ Đức và `clip-b-02.mp4` từ B. | Sửa bản C theo v1, xuất XML v1 và tham gia đối chiếu các ca khó. |
 
 Ba người làm **cùng một clip overlap** trên ba task CVAT riêng. Dùng cùng video, frame, guideline và cùng pre-label nếu áp dụng. Giữ độc lập đến khi cả ba xuất XML v0. Đo theo từng cặp A–B, A–C và B–C trên cùng phạm vi frame. Sau triage và quyết định của coach, mỗi người sửa trên bản riêng rồi xuất v1 để đo lại trước khi tạo team-gold.
