@@ -1,4 +1,4 @@
 case_id,clip,frame_or_range,description,annotator_a_choice,annotator_b_choice,triage_A_B_C,evidence,cr_id,coach_status,coach_note
-T2-M01,clip-a-03,f23-f25,Mũi tên đi thẳng gần camera bị model bỏ sót,,,,task2/miss-arrow.jpg,,,
-T2-M02,clip-a-03,f29-f31,Mũi tên kế tiếp trên cùng làn bị model bỏ sót,,,,task2/miss-arrow.jpg,,,
-T2-M03,clip-a-03,f37-f40,Cụm đèn phía phải trên cần cong bên trái chưa có box,,,,task2/miss-lights.jpg,,,
+T2-M01,clip-a-03,f23-f25,Mũi tên đi thẳng gần camera bị model bỏ sót,,,,CVAT pilot #43,,,
+T2-M02,clip-a-03,f29-f31,Mũi tên kế tiếp trên cùng làn bị model bỏ sót,,,,CVAT pilot #43,,,
+T2-M03,clip-a-03,f37-f40,Cụm đèn phía phải trên cần cong bên trái chưa có box,,,,CVAT pilot #43,,,

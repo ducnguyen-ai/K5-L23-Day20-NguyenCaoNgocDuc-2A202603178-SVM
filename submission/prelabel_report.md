@@ -1,6 +1,6 @@
 # Task 2 · Đánh giá pre-label
 
-- **Clip pilot:** `clip-a-03.mp4` (A03, 50 frame, 5 fps). Tệp [XML pre-label gốc](task2/task2-raw.xml) được nhập vào [task pilot riêng trên CVAT](http://localhost:8081/tasks/43/jobs/42). Task pilot dùng để xem lại kết quả thô.
+- **Clip pilot:** `clip-a-03.mp4` (A03, 50 frame, 5 fps). XML pre-label gốc được nhập vào task pilot CVAT #43 để xem lại kết quả thô.
 - **YOLOPv2:** `drivable` và `lane`. Vùng lái được chuyển sang polygon. Mặt nạ vạch được chuyển sang polyline và nối theo thời gian.
 - **YOLO26m + ByteTrack:** phát hiện và theo vết `traffic_light`, giữ ngưỡng thấp ở lượt pilot để rà lỗi bỏ sót. **YOLOE-26s-seg:** thử theo prompt cho `road_curb`, `road_arrow` và `traffic_light`. YOLOE sinh đề xuất cho bó vỉa và đèn. Lượt này không sinh track mũi tên đủ điều kiện. Thuộc tính màu đèn của nháp là `unknown`.
 - **Mẫu đánh giá:** 10 track đầu (`T00`–`T09`) trong tổng số 20 track. ID `Txx` là ID trong XML gốc, bắt đầu từ 0. Các track được sắp theo frame xuất hiện đầu tiên, rồi theo lớp và vị trí khi trùng frame. Mỗi track trong mẫu có một quyết định. `Missed` đếm đối tượng riêng bị bỏ sót trong cả clip, ngoài mẫu 10 track.
@@ -24,7 +24,7 @@
 | T08 | `traffic_light` | f31–f32 | Edit | Box nhảy giữa hai cụm khác nhau trên cần đèn phía trái. |
 | T09 | `traffic_light` | f32–f33 | Edit | Cùng một ID nhảy từ cụm ngoài trái sang cụm giữa. Cụm giữa đổi sang T12 ở f34. |
 
-Ảnh đối chiếu [T00–T02](task2/review-00.jpg), [T03–T06](task2/review-03.jpg) và [T07–T09](task2/review-07.jpg). Các quyết định trong bảng là kết quả rà bản thô của pilot. Giữ bản thô để so với bản đã sửa trong vòng gán.
+Ảnh đối chiếu T00–T02, T03–T06 và T07–T09 cùng XML gốc được lưu cục bộ để so với bản đã sửa trong vòng gán.
 
 ## ID switch trước khi sửa
 
@@ -40,15 +40,15 @@
 | f44 → f45 | T16 → T17 | Cụm đèn phía sau/bên cạnh trên cùng trụ bên phải. |
 | f45 → f46 | T17 → T18 | Cùng cụm phía sau/bên cạnh. |
 
-Bằng chứng [cần đèn phía trái](task2/ids-left.jpg) và [trụ đèn bên phải](task2/ids-right.jpg). Những đoạn bị che chưa xác định chắc danh tính chưa tính vào số trên.
+Đối chiếu các frame trong bảng tại cần đèn phía trái và trụ đèn bên phải. Những đoạn bị che chưa xác định chắc danh tính chưa tính vào số trên.
 
 ## Ba ca model bỏ sót
 
 | ID | Clip/frame | Đối tượng cần gán thêm | Bằng chứng |
 | --- | --- | --- | --- |
-| T2-M01 | A03 f23–f25 | Mũi tên đi thẳng ở gần camera, trong làn đang đi. | [Khung hình mũi tên](task2/miss-arrow.jpg). XML gốc không có `road_arrow`. |
-| T2-M02 | A03 f29–f31 | Mũi tên kế tiếp trên mặt đường, xuất hiện sau khi mũi tên trước đi khỏi phần mặt đường thấy được. | [Khung hình mũi tên](task2/miss-arrow.jpg), hàng dưới. |
-| T2-M03 | A03 f37–f40 | Cụm đèn phía phải trên cần đèn cong bên trái khung hình. | [Khung hình đèn và box model](task2/miss-lights.jpg). Cụm này nằm ngoài các box đang hiện. |
+| T2-M01 | A03 f23–f25 | Mũi tên đi thẳng ở gần camera, trong làn đang đi. | XML gốc không có `road_arrow`. |
+| T2-M02 | A03 f29–f31 | Mũi tên kế tiếp trên mặt đường, xuất hiện sau khi mũi tên trước đi khỏi phần mặt đường thấy được. | XML gốc không có `road_arrow`. |
+| T2-M03 | A03 f37–f40 | Cụm đèn phía phải trên cần đèn cong bên trái khung hình. | Cụm này nằm ngoài các box đang hiện trong task pilot. |
 
 ## Quyết định cho Round 1
 

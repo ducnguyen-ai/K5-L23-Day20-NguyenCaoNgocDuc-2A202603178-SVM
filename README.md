@@ -15,7 +15,7 @@ Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận 
 
 ## 1. Chuẩn bị
 
-- Tải clip từ [GitHub Releases](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/tag/day20-clips). Xem [mốc cắt và nguồn video](slides/CREDITS.md) và [bàn giao clip](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/issues/1).
+- Dùng video trong task CVAT đã được phân công. Xem [mốc cắt và nguồn video](slides/CREDITS.md).
 - Đọc [guideline v0](submission/guideline_v0.md). Khi tạo project hoặc task mới trên CVAT, mở **Labels → Raw**, dán [cvat-labels.json](cvat-labels.json) rồi bấm **Done**. Nếu project đã có bộ nhãn, dùng schema của project.
 - Mỗi task dùng một video, đặt **Frame step = 1** và kiểm tra đủ 50 frame. Chuẩn bị Form đề xuất, Sheet lớp và guideline Road v2.0 do coach cung cấp.
 
