@@ -1,5 +1,8 @@
 /.venv/
 /work/
+/tools/
+*.zip
+__pycache__/
 *.mp4
 *.mov
 *.mkv
