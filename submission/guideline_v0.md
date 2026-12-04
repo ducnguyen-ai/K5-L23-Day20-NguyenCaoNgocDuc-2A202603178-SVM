@@ -2,7 +2,7 @@
 
 Lab Day 20 · Nhóm Nguyễn Cao Ngọc Đức · L2 · 04/12/2026
 
-Mỗi clip có 50 frame ở 5 fps. Hai người gán độc lập cùng clip `overlap` trên hai task CVAT riêng, giữ nguyên thứ tự frame 0–49. Dùng chế độ **Track** cho cả năm lớp.
+Mỗi clip có 50 frame ở 5 fps. Mỗi annotator gán độc lập cùng clip `overlap` trên một task CVAT riêng, giữ nguyên thứ tự frame 0–49. Dùng chế độ **Track** cho cả năm lớp.
 
 ## Năm lớp và phạm vi gán
 

@@ -1,26 +1,25 @@
-# Lab Day 20 · Xưởng nhãn video Road/SVM
+# Day 20 · Xưởng nhãn video Road/SVM
 
-Nhóm trưởng Nguyễn Cao Ngọc Đức (`2A202603178`, L2). Nhóm đăng ký 4 người, hiện có 3 người gán nhãn.
+**K5 L2–L3 · Bài nhóm 4 người · 210 phút · 100 điểm**
 
-## Phân công
+Nhóm xây quy trình gán nhãn video Road/SVM trên CVAT, đo đồng thuận trước và sau khi cập nhật guideline, rồi kiểm mẫu để quyết định Release, Hold hoặc Rework.
 
-| Người | Round 1 | Round 2 |
+## Thành viên nhóm
+
+| Mã | Họ và tên | Vai trò |
 | --- | --- | --- |
-| Đức (A) | Gán độc lập `overlap.mp4`, `clip-a.mp4` và `clip-a-03.mp4`. Giữ guideline v0 và đề xuất gửi coach. | Sửa bản A theo v1 rồi xuất XML. Khi các bản v1 đã khóa, chủ trì phân xử team-gold và tổng hợp gói nộp. |
-| `Tuyền` (B) | Gán độc lập `overlap.mp4`, `clip-b.mp4` và `clip-b-03.mp4`. Giữ XML pre-label gốc và phụ trách tổng hợp IAA sau khi nhận đủ ba bản overlap v0. | Sửa bản B theo v1, tính lại IAA trên cùng phạm vi và phụ trách QA chéo. |
-| `trungta` (C) | Gán độc lập `overlap.mp4`, nhận `clip-a-02.mp4` từ Đức và `clip-b-02.mp4` từ B. | Sửa bản C theo v1, xuất XML v1 và tham gia đối chiếu các ca khó. |
+| A | Nguyễn Cao Ngọc Đức (`2A202603178`, L2) | Nhóm trưởng, annotator, phụ trách guideline và gói nộp |
+| B | Đặng Anh Tuyền | Annotator, tổng hợp pre-label và số liệu đồng thuận |
+| C | Lê Trung Tá | Annotator, đối chiếu các ca khó |
+| D | Chờ bổ sung | Chờ bổ sung |
 
-Ba người làm **cùng một clip overlap** trên ba task CVAT riêng. Dùng cùng video, frame, guideline và cùng pre-label nếu áp dụng. Giữ độc lập đến khi cả ba xuất XML v0. Đo theo từng cặp A–B, A–C và B–C trên cùng phạm vi frame. Sau triage và quyết định của coach, mỗi người sửa trên bản riêng rồi xuất v1 để đo lại trước khi tạo team-gold.
+## 1. Chuẩn bị
 
-Overlap dùng để đo đồng thuận. Sáu clip riêng chia đều cho ba người, mỗi người hai clip và kiểm chéo phần của nhau. Đề gốc yêu cầu sáu clip riêng và kiểm ít nhất 60 nhãn từ các clip riêng.
+- Tải clip từ [GitHub Releases](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/tag/day20-clips). Xem [mốc cắt và nguồn video](slides/CREDITS.md) và [bàn giao clip](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/issues/1).
+- Đọc [guideline v0](submission/guideline_v0.md). Khi tạo project hoặc task mới trên CVAT, mở **Labels → Raw**, dán [cvat-labels.json](cvat-labels.json) rồi bấm **Done**. Nếu project đã có bộ nhãn, dùng schema của project.
+- Mỗi task dùng một video, đặt **Frame step = 1** và kiểm tra đủ 50 frame. Chuẩn bị Form đề xuất, Sheet lớp và guideline Road v2.0 do coach cung cấp.
 
-### Bàn giao cho Trungta
-
-1. Tải [overlap chung](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/download/day20-clips/overlap.mp4), [A02 từ Đức](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/download/day20-clips/clip-a-02.mp4) và [B02 từ B](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/download/day20-clips/clip-b-02.mp4).
-2. Đọc [guideline v0](submission/guideline_v0.md) và dùng [schema CVAT Raw](cvat-labels.json) để tạo ba task video, mỗi task một MP4, **Frame step = 1**. Chốt cùng nhóm bản pre-label gốc nếu dùng cho overlap.
-3. Gán overlap độc lập trước, rồi gán A02 và B02. Xuất **CVAT for video 1.1**, lấy XML và gửi lại cho Đức. Dùng hậu tố annotator `_C` để tránh lẫn với file của A và B.
-
-## Luồng làm việc
+## 2. Làm bài
 
 | Mốc trong đề | Kết quả cần có |
 | --- | --- |
@@ -32,33 +31,11 @@ Overlap dùng để đo đồng thuận. Sáu clip riêng chia đều cho ba ng�
 | 11:45–12:10 | Đổi vai, sửa theo v1, đo lại cùng overlap, phân xử team-gold. Kiểm ≥ 60 nhãn từ clip riêng, đối chiếu overlap với team-gold, viết memo. |
 | 12:10–13:00 | Hoàn thành 5 slide, xung phong nếu nhóm chọn trình bày, nộp gói và tự làm exit ticket/retro. |
 
-## Kết nối và kiểm tra đầu vào
+Mỗi annotator gán cùng clip overlap trong task riêng, dùng cùng guideline, cùng dãy frame và cùng bản pre-label gốc nếu áp dụng. Giữ các bản v0 độc lập đến lúc xuất XML. Báo cáo ghi các cặp thực tế được so sánh. Sau khi coach duyệt thay đổi, cập nhật v1, đo lại rồi mới tạo team-gold. QA lấy mẫu ít nhất 60 nhãn từ các clip riêng.
 
-- Clip của nhóm lấy từ dashcam ban ngày CC0. `clip-a.mp4` đã có trên CVAT local của Đức. [GitHub Releases](https://github.com/ducnguyen-ai/K5-L23-Day20-NguyenCaoNgocDuc-2A202603178-SVM/releases/tag/day20-clips) · [Mốc cắt và nguồn clip](slides/CREDITS.md).
-- Điền mã nhóm, URL CVAT lớp, Sheet/Form lớp và vị trí clip coach phát tại đây khi được cấp.
-- Trên CVAT lớp, kiểm tra video mở ở frame step 1, 50 frame/clip với pack 10 giây × 5 fps, hoặc theo cấu hình coach xác nhận. Xác nhận chế độ Track và một lượt nhập/xuất **CVAT for video 1.1**. Dùng ba bản overlap riêng cho A/B/C và một bản để phân xử.
-- Khi tạo project hoặc task mới trên CVAT, mở **Labels → Raw**, dán toàn bộ nội dung [cvat-labels.json](cvat-labels.json) rồi bấm **Done**. Nếu tạo task trong một project đã có bộ nhãn này, chọn project để dùng chung schema.
-- Chọn pre-label theo lớp thực sự xuất hiện và ghi rõ giới hạn. Ghi cả trường hợp model không phủ một lớp của guideline. Chuẩn bị phương án dùng pre-label dự phòng của coach.
-- Repo học viên được đề nhắc là `Lab-K5/K5-L23-Day20-SVM-Student`. Khi nhận đường dẫn hoặc ZIP có quyền, kiểm tra README, GUIDE, RULES, RUBRIC, SUBMISSION, guideline và chạy self-test theo hướng dẫn của repo. CVAT lớp, guideline Road v2.0 và Form vẫn cần thông tin từ coach.
+## 3. Báo cáo và nộp bài
 
-## Gói nộp
-
-Dùng `submission/` để gom bản cuối. Thư mục `work/` giữ bản trung gian. Đặt XML xuất cuối dạng `team_clip_annotator.xml`, theo ID thật và quy ước chính thức khi nhận được. Giữ nguyên lịch sử v0/v1 ở `work/` để đối chiếu.
-
-[Guideline v0 của nhóm](submission/guideline_v0.md).
-
-| Hạng mục | Tệp hoặc bằng chứng |
-| --- | --- |
-| Guideline | `guideline_v0.pdf`, `guideline_v1.pdf`, `changelog.md` với ID form cho từng thay đổi |
-| Nhãn | `cvat_export/` với export từng clip, mỗi annotator một bản overlap và một bản team-gold |
-| Đo lường | `iaa_report.md`, `prelabel_report.md` |
-| Ca khó | `edge_cases.csv` với ≥ 5 ca có bằng chứng, ≥ 3 ID form. Tiêu chí chấm yêu cầu ≥ 1 đề xuất được coach duyệt. |
-| QA | `qc2_sheet.csv`, `decision.md` |
-| Trình bày | `present.pdf` với 5 slide, gồm clip và pre-label, phân vai, IAA v0 → v1, hai ca khó và kết quả duyệt, quyết định QA và bài học |
-
-Với QC2, dùng danh mục mã chính thức của lớp và bốn mã video trong đề. `QCV-21` là ID sai, `QCV-22` là thuộc tính flicker, `QCV-23` là hình học giật và `QCV-24` là vòng đời track sai. `QCV-23` là lỗi nhẹ, ba mã còn lại là lỗi chính. Khi chốt memo, mẫu dưới 60 nhãn thì kiểm thêm. Có ít nhất một lỗi nặng hoặc lỗi chính vượt 5% thì Rework. Nếu còn ca mơ hồ chờ quyết định thì Hold. Các trường hợp còn lại Release.
-
-Điểm chính tối đa 100. Present thưởng tối đa +10. Xung phong +4 hoặc bốc thăm +1, chất lượng trình bày +4, hỏi hoặc trả lời hay +2. Bằng chứng là phần trình bày thực tế và ghi nhận của coach. Hai clip stretch dành cho nhóm xong sớm, 0 điểm. Các mục này chưa thực hiện.
+Lưu tài liệu và kết quả cuối trong `submission/`. Xem [hướng dẫn nộp bài](SUBMISSION.md) và [rubric](RUBRIC.md).
 
 ## Tự kiểm trước khi làm
 

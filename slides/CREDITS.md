@@ -4,12 +4,12 @@
 
 | Clip | Đoạn theo thời gian tệp gốc | Dùng cho |
 | --- | --- | --- |
-| `overlap.mp4` | 01:02–01:12 | A, B và C gán độc lập, đo v0 và v1. |
+| `overlap.mp4` | 01:02–01:12 | Clip chung để gán độc lập, đo v0 và v1. |
 | `clip-a.mp4` | 00:52–01:02 | Clip riêng 01 của Đức. |
-| `clip-a-02.mp4` | 00:42–00:52 | Clip riêng của Trungta, chuyển từ Đức. |
+| `clip-a-02.mp4` | 00:42–00:52 | Clip riêng của Lê Trung Tá, chuyển từ Đức. |
 | `clip-a-03.mp4` | 01:22–01:32 | Clip riêng 03 của Đức. Đoạn có đèn, mũi tên sơn và chói sáng khi vào giao lộ. |
 | `clip-b.mp4` | 01:12–01:22 | Clip riêng 01 của annotator B. |
-| `clip-b-02.mp4` | 01:32–01:42 | Clip riêng của Trungta, chuyển từ B. |
+| `clip-b-02.mp4` | 01:32–01:42 | Clip riêng của Lê Trung Tá, chuyển từ Đặng Anh Tuyền. |
 | `clip-b-03.mp4` | 01:42–01:52 | Clip riêng 03 của annotator B. Có vạch phân nhánh và đoạn rẽ. |
 
 Trong đoạn overlap có vạch làn, vùng đường xe chạy, bó vỉa, mũi tên sơn và đèn giao thông. Năm lớp đề xuất là `lane`, `drivable`, `road_curb`, `road_arrow`, `traffic_light`. Đèn xuất hiện rõ nhất khi xe tới giao lộ. Chốt lớp và thuộc tính sau khi hai người đã làm pilot theo Road v2.0.
