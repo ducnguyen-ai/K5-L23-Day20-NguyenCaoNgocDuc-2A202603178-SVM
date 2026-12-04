@@ -39,6 +39,8 @@ Mỗi annotator gán cùng clip overlap trong task riêng, dùng cùng guideline
 
 Lưu tài liệu và kết quả cuối trong `submission/`. Xem [hướng dẫn nộp bài](SUBMISSION.md) và [rubric](RUBRIC.md).
 
+Nhánh `main` lưu báo cáo và tài liệu của nhóm. Video, ảnh pilot và XML CVAT được lưu riêng. Nếu nộp theo checklist mục 7 của đề, ghép các XML kết quả vào `submission/cvat_export/` trong gói nộp.
+
 ## Tự kiểm trước khi làm
 
 - F1 theo IoU kiểm tra cặp box/polygon có khớp hình học. Kappa kiểm tra đồng thuận thuộc tính trên các cặp khớp, có tính mức đồng thuận do ngẫu nhiên. Nếu F1 cao nhưng kappa thấp, nhóm sẽ mở lại thuộc tính nào ở frame nào?
