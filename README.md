@@ -37,7 +37,7 @@ Overlap dùng để đo đồng thuận. Sáu clip riêng chia đều cho hai ng
 
 Dùng `submission/` để gom bản cuối. Thư mục `work/` giữ bản trung gian. Đặt XML xuất cuối dạng `team_clip_annotator.xml`, theo ID thật và quy ước chính thức khi nhận được. Giữ nguyên lịch sử v0/v1 ở `work/` để đối chiếu.
 
-[Guideline v0 một trang](submission/guideline_v0.pdf) · [Bản chỉnh sửa Markdown](submission/guideline_v0.md).
+[Guideline v0 của nhóm](submission/guideline_v0.md).
 
 | Hạng mục | Tệp hoặc bằng chứng |
 | --- | --- |
